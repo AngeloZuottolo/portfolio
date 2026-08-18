@@ -3,35 +3,266 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Curriculum | Portfolio personale</title>
-    <meta name="description" content="Pagina curriculum del portfolio personale." />
+    <title>Curriculum — Angelo Zuottolo</title>
+    <meta
+      name="description"
+      content="Curriculum di Angelo Zuottolo — Tecnico informatico e membro del Dipartimento IT di Trans Italia, laureato in Informatica all'Università di Salerno."
+    />
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var cookieKey = 'portfolio-theme';
+        var pattern = new RegExp('(?:^|; )' + cookieKey.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '=([^;]*)');
+        var match = document.cookie.match(pattern);
+        if (!match) return;
+        var value = decodeURIComponent(match[1]);
+        if (value === 'dark' || value === 'light') root.setAttribute('data-theme', value);
+      })();
+    </script>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="hero hero-compact">
       <nav class="nav container" aria-label="Navigazione principale">
-        <a class="brand" href="index.html">Il Mio Portfolio</a>
+        <a class="brand" href="index.html">Angelo Zuottolo</a>
 
         <div class="nav-actions">
           <a class="nav-link nav-link-active" href="curriculum.html" aria-current="page">Curriculum</a>
-          <a class="nav-link" href="studi.html">Corso di studi</a>
-          <a class="nav-link" href="index.html#contatti">Contattami</a>
-          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Attiva tema scuro">
-            🌙 Tema scuro
-          </button>
+          <a class="nav-link" href="studi.html">Studi</a>
+          <a class="nav-link" href="index.html#progetti">Progetti</a>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Attiva tema scuro">🌙</button>
         </div>
       </nav>
     </header>
 
     <main class="container page-shell">
-      <section class="page-card">
-        <h1>Curriculum</h1>
-        <p>
-          Questa pagina è pronta per essere compilata successivamente con le esperienze, le competenze
-          e i risultati principali del mio percorso professionale.
-        </p>
+      <div class="resume-header">
+        <div>
+          <h1>Curriculum</h1>
+          <p class="resume-subtitle">Tecnico informatico &mdash; Membro del Dipartimento IT presso Trans Italia</p>
+          <div class="resume-contact">
+            <a href="tel:+393926050536">+39 392 605 0536</a>
+            <a href="mailto:zuottolo998@gmail.com">zuottolo998@gmail.com</a>
+            <a href="https://github.com/AngeloZuottolo" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/angelo-zuottolo-911341256/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+        <div class="resume-actions">
+          <a class="btn" href="https://github.com/AngeloZuottolo/" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn btn-primary" href="cv/Angelo-Zuottolo-CV.pdf" download="Angelo-Zuottolo-CV.pdf">Scarica PDF</a>
+        </div>
+      </div>
+
+      <section class="resume-section">
+        <h2 class="resume-section-title">Esperienze</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">Dal 07/2025 &mdash; in corso</div>
+              <h3>Trans Italia SPA &mdash; Tecnico informatico</h3>
+              <p class="timeline-subtitle">Membro del Dipartimento IT &mdash; Mercato San Severino (SA)</p>
+              <ul class="timeline-details">
+                <li>Assicuro il corretto funzionamento di terminali portatili e scanner per la tracciabilità delle merci.</li>
+                <li>Monitoro l'integrazione dei dati tra i diversi magazzini e la sede centrale.</li>
+                <li>Supporto la digitalizzazione dei documenti di trasporto (e-CMR) e la dematerializzazione dei processi.</li>
+                <li>Fornisco supporto tecnico software e hardware ai colleghi (ufficio traffico, amministrazione, magazzino).</li>
+                <li>Configuro e installo PC, stampanti termiche, dispositivi mobile e software aziendali.</li>
+                <li>Gestisco gli account aziendali e le suite di collaborazione (es. Microsoft 365).</li>
+                <li>Sviluppo automazioni in Python e progetti interni (GPS, gestionali di magazzino) per il problem solving.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">In corso</div>
+              <h3>Sviluppo portfolio personale</h3>
+              <p class="timeline-subtitle">Progetto autonomo</p>
+              <p>
+                Progettazione e realizzazione di un portfolio statico responsive con HTML, CSS
+                e JavaScript puri. Implementazione di tema chiaro/scuro con persistenza via cookie,
+                design system con variabili CSS e navigazione multi-pagina.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">2022</div>
+              <h3>ProfumoDiPulito &mdash; E-commerce web app</h3>
+              <p class="timeline-subtitle">Progetto universitario &mdash; Tecnologie Software per il Web</p>
+              <p>
+                Sviluppo di un applicativo web di e-commerce per l'esame universitario. Tecnologie:
+                HTML5, CSS3, JavaScript. Progetto completo con carrello, catalogo prodotti e
+                interfaccia utente responsive.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section">
+        <h2 class="resume-section-title">Formazione</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">2019 &mdash; 2025</div>
+              <h3>Laurea Triennale in Informatica</h3>
+              <p class="timeline-subtitle">Università degli Studi di Salerno (Unisa Fisciano)</p>
+              <p>
+                Tesi: <em>L'integrazione della realtà aumentata in medicina: design e sviluppo di SALUS A.R.</em>
+              </p>
+              <ul class="timeline-details">
+                <li>Programmazione I e II, Programmazione ad Oggetti, Ingegneria del Software</li>
+                <li>Intelligenza Artificiale, Machine Learning, Sicurezza Informatica (Cybersecurity)</li>
+                <li>Sviluppo Web e Mobile, Sistemi Operativi, Reti di Calcolatori, Architettura degli Elaboratori</li>
+                <li>Analisi Matematica, Algebra Lineare, Matematica Discreta, Calcolo delle Probabilità e Statistica</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">2013 &mdash; 2018</div>
+              <h3>Diploma Liceo Scientifico &mdash; Scienze Applicate</h3>
+              <p class="timeline-subtitle">I.S.I.S. Publio Virgilio Marone, Mercato San Severino (SA)</p>
+              <p>
+                Percorso con focus su scienze naturali, matematiche e statistiche (livello EQF 4).
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section">
+        <h2 class="resume-section-title">Lingue</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">Madrelingua</div>
+              <h3>Italiano</h3>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">C1 &mdash; Cambridge B2</div>
+              <h3>Inglese</h3>
+              <p class="timeline-subtitle">Produzione e interazione orale C1, ascolto/lettura/scrittura B2</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section">
+        <h2 class="resume-section-title">Competenze tecniche</h2>
+        <div class="skills-compact">
+          <div class="skill-group">
+            <h3>Linguaggi</h3>
+            <ul>
+              <li>Python</li>
+              <li>Java</li>
+              <li>C / C++</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Web</h3>
+            <ul>
+              <li>HTML5 / CSS3</li>
+              <li>Servlet, AJAX, jQuery</li>
+              <li>Sviluppo Web e Mobile</li>
+              <li>Unity</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Sistemi e Reti</h3>
+            <ul>
+              <li>Sistemi Operativi</li>
+              <li>Gestione Sistemi e Reti</li>
+              <li>Configurazione Reti</li>
+              <li>Cybersecurity</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Dati e Strumenti</h3>
+            <ul>
+              <li>Database Management</li>
+              <li>Microsoft 365 / Office</li>
+              <li>GitHub</li>
+              <li>Ticketing Systems</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Hardware e Supporto</h3>
+            <ul>
+              <li>Assemblaggio e Manutenzione</li>
+              <li>Troubleshooting Hardware</li>
+              <li>Terminali e scanner</li>
+              <li>Office Automation</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Soft Skills</h3>
+            <ul>
+              <li>Problem solving</li>
+              <li>Team working</li>
+              <li>Gestione stress e urgenze</li>
+              <li>Apprendimento continuo</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section">
+        <h2 class="resume-section-title">Certificazioni</h2>
+        <div class="certs-grid">
+          <div class="cert-card">
+            <div class="cert-icon">✓</div>
+            <div class="cert-info">
+              <h3>Cambridge English B2</h3>
+              <p>Certificazione di lingua inglese &mdash; livello B2 (12/2016)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section">
+        <h2 class="resume-section-title">Contributi</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">2025</div>
+              <h3>Traccar &mdash; Open Source GPS Tracking</h3>
+              <p class="timeline-subtitle">Contributi al progetto <a href="https://github.com/traccar/traccar" target="_blank" rel="noopener noreferrer">Traccar</a></p>
+              <p>
+                Collaborazione al popolare progetto open source di localizzazione GPS.
+                Contributi a <a href="https://github.com/AngeloZuottolo/ti_traccar" target="_blank" rel="noopener noreferrer">ti_traccar</a>,
+                interfaccia web per il monitoraggio e la gestione dei dispositivi.
+              </p>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-info">
+          <p>&copy; 2026 Angelo Zuottolo</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="studi.html">Studi</a>
+          <a href="https://github.com/AngeloZuottolo" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/angelo-zuottolo-911341256/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
 
     <script src="theme.js"></script>
   </body>

@@ -3,21 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Corso di studi | Portfolio personale</title>
-    <meta name="description" content="Pagina corso di studi del portfolio personale." />
+    <title>Studi — Angelo Zuottolo</title>
+    <meta
+      name="description"
+      content="Percorso di studi e certificazioni di Angelo Zuottolo — sviluppo web e informatica."
+    />
     <script>
       (function () {
         var root = document.documentElement;
         var cookieKey = 'portfolio-theme';
         var pattern = new RegExp('(?:^|; )' + cookieKey.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '=([^;]*)');
         var match = document.cookie.match(pattern);
-        if (!match) {
-          return;
-        }
+        if (!match) return;
         var value = decodeURIComponent(match[1]);
-        if (value === 'dark' || value === 'light') {
-          root.setAttribute('data-theme', value);
-        }
+        if (value === 'dark' || value === 'light') root.setAttribute('data-theme', value);
       })();
     </script>
     <link rel="stylesheet" href="styles.css" />
@@ -25,28 +24,113 @@
   <body>
     <header class="hero hero-compact">
       <nav class="nav container" aria-label="Navigazione principale">
-        <a class="brand" href="index.html">Il Mio Portfolio</a>
+        <a class="brand" href="index.html">Angelo Zuottolo</a>
 
         <div class="nav-actions">
           <a class="nav-link" href="curriculum.html">Curriculum</a>
-          <a class="nav-link nav-link-active" href="studi.html" aria-current="page">Corso di studi</a>
-          <a class="nav-link" href="index.html#contatti">Contattami</a>
-          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Attiva tema scuro">
-            🌙 Tema scuro
-          </button>
+          <a class="nav-link nav-link-active" href="studi.html" aria-current="page">Studi</a>
+          <a class="nav-link" href="index.html#progetti">Progetti</a>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Attiva tema scuro">🌙</button>
         </div>
       </nav>
     </header>
 
     <main class="container page-shell">
-      <section class="page-card">
-        <h1>Corso di studi</h1>
-        <p>
-          Questa pagina è pronta per essere completata con il mio percorso formativo, le certificazioni
-          e le aree di approfondimento su cui sto lavorando.
-        </p>
+      <div class="page-header">
+        <h1>Studi</h1>
+        <p class="page-subtitle">Laurea in Informatica &mdash; Università degli Studi di Salerno</p>
+      </div>
+
+      <section class="resume-section">
+        <h2 class="resume-section-title">Percorso formativo</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">2019 &mdash; 2025 &middot; Completato</div>
+              <h3>Laurea Triennale in Informatica</h3>
+              <p class="timeline-subtitle">Università degli Studi di Salerno (Unisa Fisciano)</p>
+              <p>
+                Tesi: <em>L'integrazione della realtà aumentata in medicina: design e sviluppo di SALUS A.R.</em>
+              </p>
+              <ul class="timeline-details">
+                <li>Programmazione I e II, Programmazione ad Oggetti, Ingegneria del Software</li>
+                <li>Intelligenza Artificiale, Machine Learning, Cybersecurity</li>
+                <li>Sviluppo Web e Mobile, Basi di dati, Reti di calcolatori</li>
+                <li>Sistemi operativi e architetture degli elaboratori</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">2013 &mdash; 2018 &middot; Completato</div>
+              <h3>Diploma Liceo Scientifico &mdash; Scienze Applicate</h3>
+              <p class="timeline-subtitle">I.S.I.S. Publio Virgilio Marone, Mercato San Severino (SA)</p>
+              <ul class="timeline-details">
+                <li>Scienze naturali, matematiche e statistiche</li>
+                <li>Scienze fisiche</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section">
+        <h2 class="resume-section-title">Certificazioni</h2>
+        <div class="certs-grid">
+          <div class="cert-card">
+            <div class="cert-icon">✓</div>
+            <div class="cert-info">
+              <h3>Cambridge English B2</h3>
+              <p>Certificazione di lingua inglese — livello B2 (12/2016)</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon">✓</div>
+            <div class="cert-info">
+              <h3>Tecnologie Software per il Web</h3>
+              <p>Esame universitario con progetto di e-commerce (ProfumoDiPulito) — Università di Salerno</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section">
+        <h2 class="resume-section-title">Aree di approfondimento</h2>
+        <div class="interests-grid">
+          <div class="interest-card">
+            <span class="interest-icon">🧩</span>
+            <h3>Automazioni</h3>
+            <p>Sviluppo di automazioni in Python per ottimizzare i processi.</p>
+          </div>
+          <div class="interest-card">
+            <span class="interest-icon">🗄️</span>
+            <h3>Backend</h3>
+            <p>Node.js, API REST, database.</p>
+          </div>
+          <div class="interest-card">
+            <span class="interest-icon">📡</span>
+            <h3>GPS Tracking</h3>
+            <p>Traccar e gestionali di magazzino.</p>
+          </div>
+        </div>
       </section>
     </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-info">
+          <p>&copy; 2026 Angelo Zuottolo</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="curriculum.html">Curriculum</a>
+          <a href="https://github.com/AngeloZuottolo" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/angelo-zuottolo-911341256/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
 
     <script src="theme.js"></script>
   </body>
